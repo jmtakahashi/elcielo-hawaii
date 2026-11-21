@@ -12,7 +12,7 @@ export default function Footer() {
         <span>Ground Floor,&nbsp;</span>
         <span>Honolulu, HI 96815</span>
       </div>
-      <div className='hours'>5:00 PM - 11:00 PM</div>
+      <div className='hours'>5:00 PM - 10:00 PM</div>
       <div className='contact'>
         <span>(808) 772-4533</span>
         <a href='mailto:info@elcielo-hawaii.com'>
